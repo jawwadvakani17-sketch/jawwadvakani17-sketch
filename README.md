@@ -1,36 +1,48 @@
 # Jawwad Vakani
 
-Web Developer • App Developer • AI Builder
+Web and App Developer | Full-Stack Builder | AI Solutions
 
-I build real-world websites, applications, and AI-powered products with a focus on practical design, usability, and deployment.
+I build and ship real-world websites, applications, and AI-powered products with a focus on practical design, usability, performance, and deployment.
 
-## Featured Projects
+## Selected Projects
 
-### 🛍️ A Perfumes
-A real-world ecommerce platform for browsing and purchasing perfumes, built with a customer-focused shopping experience.
+### A Perfumes
+E-commerce platform built for a real-world retail use case, focused on product discovery, shopping flows, and a polished customer experience.
 
-**Live:** https://aperfumes.store/
+Live: https://aperfumes.store/
 
-### 🚗 GN Car Cover
-A real-world automotive ecommerce platform focused on car covers and a streamlined product-shopping experience.
+### GN Car Cover
+Automotive e-commerce platform built around product discovery and a streamlined purchasing experience.
 
-**Live:** https://gncarcover.store/
+Live: https://gncarcover.store/
 
-### 🎓 CS with Saya
-An educational platform designed to organize and deliver learning resources, notes, and academic content through a modern web experience.
+### CS with Saya
+Educational platform designed to organize learning resources, notes, and academic content through a modern web experience.
 
-**Live:** https://www.cswithsaya.com/
+Live: https://www.cswithsaya.com/
+
+### Wavr
+A music application currently in development, focused on search, discovery, downloads, and a modern mobile-first experience.
 
 ## What I Build
 
-- 🌐 Modern websites and web applications
-- 📱 App experiences and digital products
-- 🤖 AI-powered solutions
-- 🛒 Ecommerce platforms
-- 🎓 Education technology
+- Modern websites and web applications
+- Full-stack products and backend systems
+- AI-powered applications and integrations
+- E-commerce platforms
+- Education technology products
+- Mobile application experiences
 
-> These projects are showcased as portfolio work. Their source code is not published here.
+## Technologies
 
-## Connect
+HTML · CSS · Tailwind CSS · JavaScript · TypeScript · React · Next.js · Node.js · Express · Python · PostgreSQL · Firebase · REST APIs · AI APIs
+
+## Approach
+
+I care about building products that are useful beyond the code itself: clear interfaces, reliable functionality, thoughtful architecture, and production-ready deployment.
+
+## Portfolio
 
 GitHub: https://github.com/jawwadvakani17-sketch
+
+LinkedIn: https://www.linkedin.com/in/mohammad-jawad-vakani-68806b433
