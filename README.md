@@ -1,88 +1,130 @@
-# Jawwad Vakani
+<div align="center">
 
-<p align="center">
-  <strong>WEB & APP DEVELOPER</strong><br>
-  Full-Stack Builder · AI Solutions · Product Development
-</p>
+<img src="https://www.gitskins.com/api/section/hero?username=jawwadvakani17-sketch&theme=cyber&style=aura" alt="Jawwad Vakani GitHub profile hero" width="100%"/>
 
-<p align="center">
-  <a href="https://github.com/jawwadvakani17-sketch">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/mohammad-jawad-vakani-68806b433">LinkedIn</a> ·
-  <a href="https://aperfumes.store/">A Perfumes</a> ·
-  <a href="https://gncarcover.store/">GN Car Cover</a> ·
-  <a href="https://www.cswithsaya.com/">CS with Saya</a>
-</p>
+# JAW WAD VAKANI
+
+**WEB DEVELOPER / APP DEVELOPER / AI BUILDER**
+
+Building real products across web, mobile, e-commerce, education and AI.
+
+[GitHub](https://github.com/jawwadvakani17-sketch) • [LinkedIn](https://www.linkedin.com/) • [A Perfumes](https://aperfumes.store/) • [GN Car Cover](https://gncarcover.store/) • [CS with Saya](https://www.cswithsaya.com/)
+
+</div>
 
 ---
 
-## Profile
-
-I build and ship real-world websites, applications, e-commerce platforms, and AI-powered products.
-
-My focus is on turning ideas into usable products through thoughtful interfaces, full-stack development, APIs, AI integrations, and production deployment.
-
-## Selected Work
-
-| Project | Focus | Status |
-|---|---|---|
-| [A Perfumes](https://aperfumes.store/) | E-commerce platform | Live |
-| [GN Car Cover](https://gncarcover.store/) | Automotive e-commerce | Live |
-| [CS with Saya](https://www.cswithsaya.com/) | Education platform | Live |
-| Wavr | Music application | In development |
-
-## Stack
+## SYSTEM // WHOAMI
 
 ```text
-Frontend    HTML · CSS · Tailwind CSS · JavaScript · TypeScript · React · Next.js
-Backend     Node.js · Express · Python · REST APIs
-Data        PostgreSQL · Firebase
-AI          OpenAI · Anthropic · Gemini · AI APIs
-Deployment  Netlify · Railway · Vercel · Docker
+USER        Jawwad Vakani
+ROLE        Developer / Builder
+MODE        BUILD > TEST > SHIP > ITERATE
+FOCUS       Web / Apps / AI / Product Engineering
+CURRENT     Wavr
+STYLE       Dark / technical / visual / minimal
 ```
 
-## GitHub Activity
+I turn ideas into usable products — from interfaces and APIs to deployed production systems. My work sits at the intersection of **frontend engineering, backend development, AI integrations and product design**.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jawwadvakani17-sketch&show_icons=true&hide_border=true&theme=github_dark&bg_color=0D1117&title_color=FFFFFF&text_color=8B949E&icon_color=58A6FF" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jawwadvakani17-sketch&layout=compact&hide_border=true&theme=github_dark&bg_color=0D1117&title_color=FFFFFF&text_color=8B949E" height="170" />
-</p>
+---
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=jawwadvakani17-sketch&hide_border=true&background=0D1117&ring=58A6FF&fire=F85149&currStreakLabel=FFFFFF&sideLabels=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" />
-</p>
+## CURRENTLY BUILDING
 
-## Contribution Graph
+### WAVR
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jawwadvakani17-sketch&bg_color=0D1117&color=8B949E&line=58A6FF&point=FFFFFF&area=true&hide_border=true" />
-</p>
+A modern music application focused on discovery, search, playback, downloads and a mobile-first product experience.
 
-## Chess
+**Frontend:** React / TypeScript  
+**Backend:** Node.js / Express  
+**Deployment:** Netlify / Railway
 
-<p align="center">
-  <a href="https://www.chess.com/">
-    <img src="https://img.shields.io/badge/CHESS-PLAYER-0D1117?style=for-the-badge&logo=lichess&logoColor=FFFFFF&labelColor=161B22" />
-  </a>
-</p>
+---
 
-A separate chess profile can be linked here when the account is connected, allowing the profile to show real chess ratings and activity rather than fabricated statistics.
+## SELECTED BUILDS
 
-## Currently Building
+| Project | What it is | Status |
+| --- | --- | --- |
+| **A Perfumes** | E-commerce platform | Live |
+| **GN Car Cover** | Automotive e-commerce platform | Live |
+| **CS with Saya** | Education / learning platform | Live |
+| **Wavr** | Music application | Building |
 
-**Wavr** — a modern music application focused on discovery, search, downloads, and a mobile-first product experience.
+> Real-world products first. Source code for client projects is not publicly exposed.
 
-## Principles
+---
+
+## TECH ARSENAL
+
+<div align="center">
+
+<img src="https://www.gitskins.com/api/section/stack?username=jawwadvakani17-sketch&theme=cyber&style=aura" alt="Technology stack" width="90%"/>
+
+</div>
 
 ```text
-Build useful things.
-Ship real products.
-Keep interfaces simple.
-Learn by building.
-Improve continuously.
+FRONTEND    HTML / CSS / Tailwind / JavaScript / TypeScript / React / Next.js
+BACKEND     Node.js / Express / Python / REST APIs
+DATA        PostgreSQL / Firebase
+AI          OpenAI / Anthropic / Gemini / AI APIs
+DEPLOY      Netlify / Railway / Vercel / Docker
+WORKFLOW    Git / GitHub / API integration / Product development
 ```
 
 ---
 
-<p align="center">
-  <sub>Designed as a dark, minimal developer profile.</sub>
-</p>
+## GITHUB // ACTIVITY
+
+<div align="center">
+
+<img src="https://www.gitskins.com/api/section/stats?username=jawwadvakani17-sketch&theme=cyber&style=aura" alt="GitHub statistics" width="90%"/>
+
+<br><br>
+
+<img src="https://www.gitskins.com/api/section/heatmap?username=jawwadvakani17-sketch&theme=matrix&style=aura" alt="GitHub contribution activity" width="90%"/>
+
+</div>
+
+---
+
+## CONTRIBUTION PLAYGROUND
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=jawwadvakani17-sketch&bg_color=0d1117&color=8b949e&line=58a6ff&point=ffffff&area=true&hide_border=true" alt="Contribution graph" width="95%"/>
+
+</div>
+
+---
+
+## CHESS // SIDE QUEST
+
+<div align="center">
+
+[![Chess](https://img.shields.io/badge/CHESS-PLAYER-0d1117?style=for-the-badge&logo=lichess&logoColor=ffffff)](https://www.chess.com/)
+
+</div>
+
+Strategy outside the codebase.
+
+---
+
+## BUILD PHILOSOPHY
+
+```text
+01  Build useful things.
+02  Ship real products.
+03  Keep interfaces intentional.
+04  Learn through implementation.
+05  Improve continuously.
+```
+
+---
+
+<div align="center">
+
+<img src="https://www.gitskins.com/api/section/stats?username=jawwadvakani17-sketch&theme=midnight&style=aura" alt="Profile signal" width="75%"/>
+
+**BUILDING IN PUBLIC. SHIPPING IN PRIVATE.**
+
+</div>
