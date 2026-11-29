@@ -9,7 +9,6 @@
 <br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-jawwadvakani17--sketch-181717?style=for-the-badge&logo=github)](https://github.com/jawwadvakani17-sketch)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cswithsaya.com)
 [![Location](https://img.shields.io/badge/Location-Karachi%2C%20Pakistan-0A7B65?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.google.com/maps/search/?api=1&query=Karachi%2C%20Pakistan)
 
 </div>
@@ -91,7 +90,6 @@ I enjoy taking an idea from its early concept to a working product — thinking 
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/jawwadvakani17-sketch)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cswithsaya.com)
 
 <br/>
 
